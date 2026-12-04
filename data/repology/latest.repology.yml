@@ -1,3 +1,25 @@
+- repo: nix_stable_25_05
+  srcname: sharing
+  visiblename: sharing
+  version: 1.2.2
+  origversion: null
+  status: outdated
+  summary: Command-line tool to share directories and files to mobile devices
+  maintainers:
+    - lostattractor@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: sharing
+  visiblename: sharing
+  version: 1.2.2
+  origversion: null
+  status: outdated
+  summary: Command-line tool to share directories and files to mobile devices
+  maintainers:
+    - lostattractor@gmail.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: sharing
   binname: sharing
@@ -32,29 +54,18 @@
     - lostattractor@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_05
-  srcname: sharing
-  visiblename: sharing
-  version: 1.2.2
-  origversion: null
-  status: outdated
-  summary: Command-line tool to share directories and files to mobile devices
-  maintainers:
-    - lostattractor@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: sharing
-  visiblename: sharing
-  version: 1.2.2
-  origversion: null
-  status: outdated
-  summary: Command-line tool to share directories and files to mobile devices
-  maintainers:
-    - lostattractor@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
+  srcname: sharing
+  visiblename: sharing
+  version: 1.2.2
+  origversion: null
+  status: outdated
+  summary: Command-line tool to share directories and files to mobile devices
+  maintainers:
+    - lostattractor@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: sharing
   visiblename: sharing
   version: 1.2.2
